@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منيو فلافل عرفة</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>منيو فلافل عرفة</h1>
+
+<div class="menu-container">
+
+  <div class="menu-section">
+    <h2>الفلافل</h2>
+    <div class="menu-item">
+      <img src="images/falafel1.jpg" alt="فلافل كلاسيك">
+      <div class="item-info">
+        <h3>فلافل كلاسيك</h3>
+        <p>السعر: 10 ريال</p>
+        <button class="add-to-cart" data-name="فلافل كلاسيك" data-price="10">+</button>
+      </div>
+    </div>
+    <div class="menu-item">
+      <img src="images/falafel2.jpg" alt="فلافل بالجبنة">
+      <div class="item-info">
+        <h3>فلافل بالجبنة</h3>
+        <p>السعر: 15 ريال</p>
+        <button class="add-to-cart" data-name="فلافل بالجبنة" data-price="15">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-section">
+    <h2>الشوربات</h2>
+    <div class="menu-item">
+      <img src="images/soup1.jpg" alt="شوربة عدس">
+      <div class="item-info">
+        <h3>شوربة عدس</h3>
+        <p>السعر: 8 ريال</p>
+        <button class="add-to-cart" data-name="شوربة عدس" data-price="8">+</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- الأصناف المختارة -->
+<h2>الأصناف المختارة</h2>
+<ul id="selected-items"></ul>
+<button id="go-to-cart">عرض السلة</button>
+
+<script src="script.js"></script>
+</body>
+</html>

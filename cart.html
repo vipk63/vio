@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سلة الطلبات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>سلة الطلبات</h1>
+
+<ul id="cart-items"></ul>
+<p id="total-price">المجموع: 0 ريال</p>
+
+<div class="customer-info">
+  <input type="text" id="customer-name" placeholder="أدخل اسمك">
+  <select id="delivery-type">
+    <option value="استلام شخصي">استلام شخصي</option>
+    <option value="توصيل">توصيل</option>
+  </select>
+</div>
+
+<button id="checkout">تأكيد الطلب</button>
+
+<script src="cart.js"></script>
+</body>
+</html>
